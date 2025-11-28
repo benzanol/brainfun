@@ -14,6 +14,10 @@
     e.stopPropagation();
     program = program.filter((f) => f !== func);
   }
+
+  function moveFn(start: number, end: number) {
+    program = moveArrayItem([...program], start+1, end+1);
+  }
 </script>
 
 <style>
@@ -80,7 +84,7 @@
 <div class="drag-container">
   {#each program.slice(1) as func}
     <div class="row">
-      <Grabber fn={(start, end) => { program = moveArrayItem(program, start+1, end+1); }} />
+      <Grabber fn={moveFn} />
         <div class="function">
           <Accordion>
             <div slot="head" class="function-summary">
