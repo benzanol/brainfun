@@ -1,0 +1,76 @@
+html {
+  width: 80vw;
+  height: 80vh;
+}
+
+body {
+  font-family: sans;
+  margin: 0;
+  font-size: 1.2em;
+  /* transform-origin: top left; */
+  /* transform: scale(1.25); */
+}
+
+
+.icon-button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 0 6px;
+  transform: scale(1.4);
+}
+
+button:not(.icon-button) {
+  background: white;
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid gray;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+textarea {
+  margin: 4px;
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid gray;
+}
+
+
+.dragging-item {
+  background-color: var(--bg);
+  border: 1px solid var(--gray);
+
+  pointer-events: none;
+
+  position: absolute;
+  /* width: 100%; */
+  transform: translateY(-50%);
+}
+
+.filler-item {
+  color: transparent;
+  background-color: var(--gray);
+}
+
+
+.grabber {
+  touch-action: none;
+  cursor: grab;
+
+  font-size: 1.0em;
+  translate: 0 0.1em;
+
+  display: inline-block;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2px;
+  height: fit-content;
+}
+
+.grabber-dot {
+  width: 3px;
+  height: 3px;
+  background-color: "#888";
+  border-radius: 50%;
+}
